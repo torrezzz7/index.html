@@ -1,0 +1,57 @@
+h4{
+color: rgba(6, 7, 7, 0.871);
+margin-top: 2px;
+margin-bottom: 2px;
+text-align: center;
+font-family: 'Times New Roman', Times, serif;
+}
+
+div{
+    background: white;
+    border-radius: 10px;
+    box-shadow: 5px 5px 45px rgb(78, 45, 55);
+}
+
+div{
+display: flex;
+flex-direction: row;
+background: hwb(202 26% 1%);
+border-radius: 10px;
+box-shadow: 5px 5px 5px rgb(90, 86, 86);
+text-align: center;
+}
+
+.cajaimage{
+width: 90px; ;
+border-radius: 0%;
+box-shadow: none;
+margin-left: 10px;
+margin-top: 10px;
+}
+.cajatitulo{
+margin-right: 30%;
+margin-left: 30%;
+border-radius: 0%;
+text-align: center;
+border-radius: 0%;
+box-shadow: none;
+}
+img{
+    width: 80px;
+}
+H1{
+color: rgb(0, 0, 0);
+}
+
+.contenido{
+    background-image: url("contenido.jpeg");
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+
+
+
+
